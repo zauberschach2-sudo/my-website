@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leander K. – Saxophonist für besondere Anlässe</title>
+  <style>
+    body {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      margin: 0;
+      background-color: #fffdf9;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(to bottom, #fff8e1, #fffdf9);
+    }
+    header h1 {
+      font-size: 2.5em;
+      color: #c7a356;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2em;
+      color: #555;
+    }
+    section {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+    h2 {
+      color: #c7a356;
+      border-bottom: 2px solid #c7a356;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+    .angebot-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .angebot {
+      background-color: #fff;
+      border: 1px solid #eee;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    }
+    .konditionen ul {
+      list-style: none;
+      padding: 0;
+    }
+    .konditionen li::before {
+      content: '🎵';
+      margin-right: 8px;
+    }
+    .kontakt-formular input, .kontakt-formular textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1em;
+    }
+    .kontakt-formular button {
+      background-color: #c7a356;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-size: 1em;
+      cursor: pointer;
+    }
+    .kontakt-formular button:hover {
+      background-color: #b99743;
+    }
+    footer {
+      text-align: center;
+      background-color: #f7f3ea;
+      padding: 20px;
+      color: #666;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Leander K.</h1>
+    <p>Saxophonist für besondere Anlässe – Hochzeiten, Vernissagen, Feiern & Eröffnungen</p>
+    <p><em>„Musik, die Emotionen weckt und Momente unvergesslich macht.“</em></p>
+    <p>[Hier kommt dein Foto mit Saxophon hin]</p>
+  </header>
+
+  <section id="ueber-mich">
+    <h2>Über mich</h2>
+    <p>[Hier kannst du etwas über dich schreiben – z. B. seit wann du spielst, was dich motiviert und welche Stilrichtungen du bevorzugst.]</p>
+  </section>
+
+  <section id="angebote">
+    <h2>Auftritte & Angebote</h2>
+    <div class="angebot-grid">
+      <div class="angebot">
+        <h3>Hochzeiten</h3>
+        <p>Romantische Stücke und gefühlvolle Balladen für den schönsten Tag im Leben.</p>
+      </div>
+      <div class="angebot">
+        <h3>Vernissagen</h3>
+        <p>Stilvolle Hintergrundmusik, die Kunst und Atmosphäre verbindet.</p>
+      </div>
+      <div class="angebot">
+        <h3>Feiern & Jubiläen</h3>
+        <p>Lebendige und festliche Musik für Geburtstage und besondere Momente.</p>
+      </div>
+      <div class="angebot">
+        <h3>Geschäftseröffnungen</h3>
+        <p>Elegante Saxophonklänge für einen unvergesslichen ersten Eindruck.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="konditionen" class="konditionen">
+    <h2>Konditionen</h2>
+    <ul>
+      <li>Buchung mindestens 2 Wochen im Voraus.</li>
+      <li>Auftrittsdauer: 30–60 Minuten pro Set (nach Absprache).</li>
+      <li>Repertoire: Jazz, Pop, Klassik – auf Wunsch auch individuelle Stücke.</li>
+      <li>Eigene Technik & Saxophon vorhanden.</li>
+      <li>Preise: auf Anfrage.</li>
+      <li>[Hier kannst du noch Audio-Proben oder Links zu Videos einfügen]</li>
+    </ul>
+  </section>
+
+  <section id="kontakt">
+    <h2>Kontakt</h2>
+    <form class="kontakt-formular">
+      <input type="text" placeholder="Name" required>
+      <input type="email" placeholder="E-Mail" required>
+      <textarea rows="5" placeholder="Ihre Nachricht oder Buchungsanfrage..." required></textarea>
+      <button type="submit">Nachricht senden</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Leander K. – Saxophonist für besondere Anlässe</p>
+  </footer>
+</body>
+</html>
